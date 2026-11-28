@@ -1,0 +1,7 @@
+ref,part,description,qty,approx_unit_price_usd,notes
+U1,Arduino Uno R3 (or compatible),Microcontroller board,1,,see docs/microcontrollers.md
+D1,5mm red LED,Standard indicator LED,1,0.05,any color works; adjust resistor if forward voltage differs
+R1,330 ohm 1/4W resistor,LED current-limiting resistor,1,0.02,sized for (5V - LED Vf)/330R ≈ 9-10mA for a ~1.8-2V red LED forward drop
+SW1,Momentary tactile pushbutton,4-pin 6mm tactile switch,1,0.05,
+R2,10k ohm 1/4W resistor,Pull-down on button input,1,0.02,omit if using INPUT_PULLUP in software and wiring button to GND instead
+-,Breadboard + jumper wires,Prototyping,1,,for breadboard build; see README for PCB notes
