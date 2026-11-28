@@ -1,0 +1,7 @@
+ref,part,description,qty,approx_unit_price_usd,notes
+U1,ESP32-C3 module/dev board,BLE-capable MCU,1,,see docs/microcontrollers.md; any BLE-capable ESP32 variant works with firmware adjustment
+U2,SHT31 breakout,I2C temperature/humidity sensor,1,,see docs/sensors.md for wiring/read code
+U3,TP4056-based charge+protection module,single-cell charger module (protection varies),1,,verify the exact board schematic; TP4056 alone is not cell protection
+BT1,LiPo battery (1S, e.g. 500-1000mAh),Power source,1,,see docs/batteries.md for charging safety
+R1,R2,4.7k ohm 1/4W resistor (x2),I2C pull-ups (SDA/SCL),2,0.02,omit if the SHT31 breakout already has onboard pull-ups
+-,JST-PH 2-pin connector,Battery connector,1,,match to the battery's existing connector rather than re-terminating the battery leads
