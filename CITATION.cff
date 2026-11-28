@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Electronics & PCB Mentor"
+type: software
+authors:
+  - family-names: "Lenka"
+    given-names: "Nirmalya"
+repository-code: "https://github.com/NirmalyaLenka/electronics-project-pcb-mentor"
+license: "MIT"
+date-released: "2026-11-28"
+version: "1.1.0"
+keywords:
+  - electronics
+  - pcb-design
+  - embedded-systems
+  - kicad
+  - education
