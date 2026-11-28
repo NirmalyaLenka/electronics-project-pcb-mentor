@@ -1,0 +1,73 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <style>
+    .axis { stroke: #333; stroke-width: 1.5; }
+    .grid { stroke: #ddd; stroke-width: 1; }
+    .ext { stroke: #2a7de1; stroke-width: 2.5; fill: none; }
+    .int { stroke: #d1472a; stroke-width: 2.5; fill: none; }
+    .pt-ext { fill: #2a7de1; }
+    .pt-int { fill: #d1472a; }
+    text { fill: #222; }
+    .title { font-size: 15px; font-weight: bold; }
+    .caption { font-size: 11px; fill: #555; }
+  </style>
+
+  <text x="350" y="24" text-anchor="middle" class="title">Minimum trace width vs. current (IPC-2221, 1 oz copper, 20°C rise)</text>
+
+  <!-- gridlines -->
+  <line class="grid" x1="60" y1="50" x2="60" y2="350"/>
+  <line class="grid" x1="60" y1="350" x2="600" y2="350"/>
+  <line class="grid" x1="60" y1="275" x2="600" y2="275"/>
+  <line class="grid" x1="60" y1="200" x2="600" y2="200"/>
+  <line class="grid" x1="60" y1="125" x2="600" y2="125"/>
+  <line class="grid" x1="60" y1="50" x2="600" y2="50"/>
+
+  <!-- axes -->
+  <line class="axis" x1="60" y1="350" x2="600" y2="350"/>
+  <line class="axis" x1="60" y1="50" x2="60" y2="350"/>
+
+  <!-- y labels (mil) -->
+  <text x="48" y="354" text-anchor="end">0</text>
+  <text x="48" y="279" text-anchor="end">62.5</text>
+  <text x="48" y="204" text-anchor="end">125</text>
+  <text x="48" y="129" text-anchor="end">187.5</text>
+  <text x="48" y="54" text-anchor="end">250</text>
+  <text x="20" y="200" text-anchor="middle" transform="rotate(-90 20 200)">Width (mil)</text>
+
+  <!-- x labels (A) -->
+  <text x="60" y="370" text-anchor="middle">0</text>
+  <text x="150" y="370" text-anchor="middle">1</text>
+  <text x="240" y="370" text-anchor="middle">2</text>
+  <text x="330" y="370" text-anchor="middle">3</text>
+  <text x="420" y="370" text-anchor="middle">4</text>
+  <text x="510" y="370" text-anchor="middle">5</text>
+  <text x="600" y="370" text-anchor="middle">6</text>
+  <text x="330" y="392" text-anchor="middle">Current (A)</text>
+
+  <!-- external layer line -->
+  <polyline class="ext" points="105,346.4 150,340.6 240,325.8 330,307.6 420,287 510,264.2 600,239.7"/>
+  <circle class="pt-ext" cx="105" cy="346.4" r="3"/>
+  <circle class="pt-ext" cx="150" cy="340.6" r="3"/>
+  <circle class="pt-ext" cx="240" cy="325.8" r="3"/>
+  <circle class="pt-ext" cx="330" cy="307.6" r="3"/>
+  <circle class="pt-ext" cx="420" cy="287" r="3"/>
+  <circle class="pt-ext" cx="510" cy="264.2" r="3"/>
+  <circle class="pt-ext" cx="600" cy="239.7" r="3"/>
+
+  <!-- internal layer line -->
+  <polyline class="int" points="105,340.6 150,325.8 240,287 330,239.7 420,186 510,126.8 600,63.1"/>
+  <circle class="pt-int" cx="105" cy="340.6" r="3"/>
+  <circle class="pt-int" cx="150" cy="325.8" r="3"/>
+  <circle class="pt-int" cx="240" cy="287" r="3"/>
+  <circle class="pt-int" cx="330" cy="239.7" r="3"/>
+  <circle class="pt-int" cx="420" cy="186" r="3"/>
+  <circle class="pt-int" cx="510" cy="126.8" r="3"/>
+  <circle class="pt-int" cx="600" cy="63.1" r="3"/>
+
+  <!-- legend -->
+  <line x1="420" y1="70" x2="450" y2="70" class="ext"/>
+  <text x="456" y="74">External layer</text>
+  <line x1="420" y1="90" x2="450" y2="90" class="int"/>
+  <text x="456" y="94">Internal layer</text>
+
+  <text x="60" y="408" class="caption">Values computed from the IPC-2221 curve-fit formula via scripts/trace_calc.py. Chart capped at 6A for readability — see docs/pcb-routing.md for higher currents.</text>
+</svg>
