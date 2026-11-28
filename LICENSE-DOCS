@@ -1,0 +1,9 @@
+# Documentation and project-content licence
+
+Unless a file says otherwise, original human-readable content in `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `PUBLISH_TO_GITHUB_WINDOWS.md`, `docs/`, `projects/`, `electronics-pcb-mentor-skill/`, and original diagrams under `assets/` is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** licence.
+
+You may share and adapt those materials if you give appropriate credit, link to the licence, and indicate whether changes were made. If you remix, transform, or build upon the material, you must distribute your contributions under the same licence. Do not imply endorsement by the original author.
+
+Licence text: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
+
+The Python source code under `scripts/` and `tests/` remains MIT-licensed under [`LICENSE`](LICENSE). Third-party product names, logos, datasheets, standards, and externally sourced material remain the property of their respective owners and are not relicensed by this notice.
