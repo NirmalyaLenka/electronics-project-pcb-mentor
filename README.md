@@ -96,3 +96,10 @@ Code under `scripts/`, `tests/`, and workflow configuration is MIT-licensed; ori
 ## Citation
 
 See [`CITATION.cff`](CITATION.cff).
+
+## Maintenance & verification audit
+
+- **Audit date:** 21 December 2026.
+- **Repository integrity tests:** commit [`218fd3d`](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/commit/218fd3da0d28b78918f8031889bad247b6b484c0) added `tests/test_repo_integrity.py`, covering relative Markdown links, SVG XML parsing, and citation owner metadata. The commit diff was inspected; these tests were **not executed during this audit**.
+- **CI/status:** no combined status checks or push-triggered workflow runs were returned for that commit. This is missing evidence, not proof that CI is absent.
+- **Scope:** this was a documentation and commit review only. No application tests, builds, or hardware checks were run during this audit.
