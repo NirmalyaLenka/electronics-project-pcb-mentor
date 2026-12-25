@@ -99,8 +99,9 @@ See [`CITATION.cff`](CITATION.cff).
 
 ## Maintenance & verification audit
 
-- **Audit date:** 24 December 2026.
+- **Audit date:** 25 December 2026.
 - **Repository integrity tests:** commit [`218fd3d`](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/commit/218fd3da0d28b78918f8031889bad247b6b484c0) added `tests/test_repo_integrity.py`, covering relative Markdown links, SVG XML parsing, and citation owner metadata. The diff was inspected; these tests were not independently executed during this audit.
 - **CI/status for the test commit:** no combined status checks or push-triggered workflow runs were returned for `218fd3d`. This is missing evidence, not proof that CI is absent.
 - **CI/status for the prior README audit commit:** the push-triggered `CI` workflow for [`bf1422f`](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/commit/bf1422f6274f1c7c7f52e0aa072fb6164dd2c58e) completed successfully (run [50815268448](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/actions/runs/50815268448)). This verifies that workflow run only; it does not mean tests were manually rerun during this audit.
+- **CI/status for this README audit commit:** the push-triggered `CI` workflow for [`767c049`](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/commit/767c0495b45201a0c9fec2eca44edf8a8b270796) completed successfully (run [51596948671](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor/actions/runs/51596948671)). This verifies the workflow run only; no tests were independently rerun.
 - **Scope:** documentation, commit metadata/diff, and available CI evidence reviewed. No application tests, local builds, or hardware checks were run during this audit.
